@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <h2>Registration Form</h2>
+    <form action="mailto:purvigupta01@outlook.com" method="post" enctype="text/plain">
+        
+<label for ="fullName">full Name:
+    <input type="text"  placeholder="Your Name"  autofocus  required>
+</label><br><br> 
+<label for ="email">Email:
+    <input type="email"  placeholder="Your Email" required>
+</label><br><br>
+<label for ="Mobile">Mobile:
+    <input type="tel" maxlength="10" placeholder="Your mobile Number" required>
+</label><br><br>
+<label for ="dob">DOB(Date of Birth):
+    <input type="date"  >
+</label><br><br>
+<label for ="gender">Gender:
+    <input type="radio" name="gender" value=""Male>Male
+    <input type="radio" name="gender" value="Female">Female
+     <input type="radio" name="gender" value="Other">Other
+    </label><br><br>
+<label for ="country">Country:
+    <select id="country" name="country" >
+        <option value="India" selected>India</option>
+    <option value="usa">USA</option>
+    <option value="uk">UK</option>
+    <option value="canada">Canada</option>
+     <option value="japan">Japan</option>
+      <option value="italy">Italy</option>
+       <option value="brazil">Brazil</option>
+        <option value="south_africa">South Africa</option>
+        <option value="russia">Russia</option>
+        <option value="uae">United Arab Emirates</option>
+        <option value="singapore">Singapore</option>
+         <option value="spain">Spain</option>
+        <option value="portugal">Portugal</option>
+        <option value="netherlands">Netherlands</option>
+        <option value="belgium">Belgium</option>
+        <option value="switzerland">Switzerland</option>
+        <option value="austria">Austria</option>
+        <option value="sweden">Sweden</option>
+        <option value="norway">Norway</option>
+        <option value="denmark">Denmark</option>
+        <option value="finland">Finland</option>
+</select>
+
+</label><br><br>
+<label for ="state">state:
+    <select  name="state" >
+        <option value="" selected disabled>Select your state</option>
+
+        <option value="andhra_pradesh">Andhra Pradesh</option>
+        <option value="arunachal_pradesh">Arunachal Pradesh</option>
+        <option value="assam">Assam</option>
+        <option value="bihar">Bihar</option>
+        <option value="chhattisgarh">Chhattisgarh</option>
+        <option value="goa">Goa</option>
+        <option value="gujarat">Gujarat</option>
+        <option value="haryana">Haryana</option>
+        <option value="himachal_pradesh">Himachal Pradesh</option>
+        <option value="jharkhand">Jharkhand</option>
+        <option value="karnataka">Karnataka</option>
+          <option value="kerala">Kerala</option>
+        <option value="madhya_pradesh">Madhya Pradesh</option>
+        <option value="maharashtra">Maharashtra</option>
+        <option value="manipur">Manipur</option>
+        <option value="meghalaya">Meghalaya</option>
+        <option value="mizoram">Mizoram</option>
+        <option value="nagaland">Nagaland</option>
+        <option value="odisha">Odisha</option>
+        <option value="punjab">Punjab</option>
+        <option value="rajasthan">Rajasthan</option>
+        <option value="sikkim">Sikkim</option>
+        <option value="tamil_nadu">Tamil Nadu</option>
+        <option value="telangana">Telangana</option>
+        <option value="tripura">Tripura</option>
+        <option value="uttar_pradesh">Uttar Pradesh</option>
+           <option value="uttarakhand">Uttarakhand</option>
+        <option value="west_bengal">West Bengal</option>
+</select>
+
+</label><br><br>
+<label for ="city">City:
+ <select name="city">
+<option value="" selected disabled>Select your city</option>
+ 
+        <option value="indore">Indore (MP)</option>
+        <option value="bhopal">Bhopal (MP)</option>
+        <option value="gwalior">Gwalior (MP)</option>
+    <option value="mumbai">Mumbai (MH)</option>
+        <option value="pune">Pune (MH)</option>
+        <option value="nagpur">Nagpur (MH)</option>
+        <option value="lucknow">Lucknow (UP)</option>
+        <option value="kanpur">Kanpur (UP)</option>
+        <option value="agra">Agra (UP)</option>
+<option value="lucknow">Lucknow (UP)</option>
+        <option value="kanpur">Kanpur (UP)</option>
+        <option value="agra">Agra (UP)</option>
+  <option value="bangalore">Bangalore (KA)</option>
+        <option value="mysore">Mysore (KA)</option>
+  <option value="new_delhi">New Delhi</option>
+   <option value="guwahati">Guwahati (Assam)</option>
+        <option value="dibrugarh">Dibrugarh (Assam)</option>
+        <option value="silchar">Silchar (Assam)</option>
+</select>
+
+
+</label> <br><br>
+<label for ="pincode">Pincode:
+<input type="number" maxlength="6"  pattern="[0-9]{6}"required>
+</label><br><br>
+<label for="address">Address:
+  <textarea name="address"
+  placeholder="house no,street,Area,City"
+  rows="5" cols="30"required></textarea>
+</label><br><br>
+<label for ="profilepic">Profile Picture:
+    <input type="file" name="profilepic" accept="image/*" required>
+</label><br><br>
+<label for ="password">Password:
+    <input type="password"  
+    placeholder="enter your password" 
+    minlength="6" required><small>Must contain at least 6 characters</small>
+</label><br><br>
+<label >
+    <input type="checkbox" name="terms"required>I agree to Terms & conditions
+</label><br><br>
+
+<input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
